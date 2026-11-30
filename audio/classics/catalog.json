@@ -1,0 +1,924 @@
+{
+ "id": "commons-classics",
+ "version": 1,
+ "recordings": [
+  {
+   "id": "b5",
+   "composer": "Ludwig van Beethoven",
+   "face": "beethoven",
+   "work": {
+    "it": "Sinfonia n. 5",
+    "en": "Symphony No. 5",
+    "fr": "Symphonie n° 5",
+    "de": "Sinfonie Nr. 5",
+    "es": "Sinfonía n.º 5"
+   },
+   "performer": "",
+   "credit": "http://www-plan.cs.colorado.edu/henkel/fso/index-en.html",
+   "source": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg",
+   "license": "Public domain",
+   "title": "Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg",
+   "file": "b5.mp3",
+   "from": 52.3,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "nacht",
+   "composer": "Wolfgang Amadeus Mozart",
+   "face": "mozart",
+   "work": {
+    "it": "Eine kleine Nachtmusik, K. 525",
+    "en": "Eine kleine Nachtmusik, K. 525",
+    "fr": "Une petite musique de nuit, K. 525",
+    "de": "Eine kleine Nachtmusik KV 525",
+    "es": "Pequeña serenata nocturna, K. 525"
+   },
+   "performer": "",
+   "credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+   "license": "CC BY-SA 2.0",
+   "title": "Mozart - Eine kleine Nachtmusik - 1. Allegro.ogg",
+   "file": "nacht.mp3",
+   "from": 42.6,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "m40",
+   "composer": "Wolfgang Amadeus Mozart",
+   "face": "mozart",
+   "work": {
+    "it": "Sinfonia n. 40, K. 550",
+    "en": "Symphony No. 40, K. 550",
+    "fr": "Symphonie n° 40, K. 550",
+    "de": "Sinfonie Nr. 40 KV 550",
+    "es": "Sinfonía n.º 40, K. 550"
+   },
+   "performer": "",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/1577-symphony-no-40-in-g-minor-k-550/ The Musopen website requires ",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
+   "license": "Public domain",
+   "title": "Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac",
+   "file": "m40.mp3",
+   "from": 43.1,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "figaro",
+   "composer": "Wolfgang Amadeus Mozart",
+   "face": "mozart",
+   "work": {
+    "it": "Le nozze di Figaro: Ouverture",
+    "en": "The Marriage of Figaro: Overture",
+    "fr": "Les Noces de Figaro : Ouverture",
+    "de": "Die Hochzeit des Figaro: Ouvertüre",
+    "es": "Las bodas de Fígaro: Obertura"
+   },
+   "performer": "",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/43979-overture-to-the-marriage-of-figaro-k-492/ The Musopen website",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozart,_The_Marriage_of_Figaro_(overture).ogg",
+   "license": "CC0",
+   "title": "Mozart, The Marriage of Figaro (overture).ogg",
+   "file": "figaro.mp3",
+   "from": 28.8,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "zauber",
+   "composer": "Wolfgang Amadeus Mozart",
+   "face": "mozart",
+   "work": {
+    "it": "Il flauto magico",
+    "en": "The Magic Flute",
+    "fr": "La Flûte enchantée",
+    "de": "Die Zauberflöte",
+    "es": "La flauta mágica"
+   },
+   "performer": "",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/2714-the-magic-flute-k-620/ The Musopen website requires all upload",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozart_-_Die_Zauberfl%C3%B6te,_K620_-_Overture_(Musopen_Symphony).flac",
+   "license": "Public domain",
+   "title": "Mozart - Die Zauberflöte, K620 - Overture (Musopen Symphony).flac",
+   "file": "zauber.mp3",
+   "from": 48.1,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "bwv565",
+   "composer": "Johann Sebastian Bach",
+   "face": "bach",
+   "work": {
+    "it": "Toccata e fuga in re minore, BWV 565",
+    "en": "Toccata and Fugue in D minor, BWV 565",
+    "fr": "Toccata et fugue en ré mineur, BWV 565",
+    "de": "Toccata und Fuge d-Moll BWV 565",
+    "es": "Tocata y fuga en re menor, BWV 565"
+   },
+   "performer": "",
+   "credit": "http://pool.publicdomainproject.org/index.php?title=Hmv-d1428-5-0762",
+   "source": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_Philadelphia_Orchestra,_Leopold_Stokowski_-_Toccata_and_Fugue_in_D_minor,_BWV_565_-_Bach_-_Hmv-d1428-5-0762.flac",
+   "license": "Public domain",
+   "title": "PDP-CH - Philadelphia Orchestra, Leopold Stokowski - Toccata and Fugue in D minor, BWV 565 - Bach - Hmv-d1428-5-0762.flac",
+   "file": "bwv565.mp3",
+   "from": 30.9,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "brand3",
+   "composer": "Johann Sebastian Bach",
+   "face": "bach",
+   "work": {
+    "it": "Concerto brandeburghese n. 3",
+    "en": "Brandenburg Concerto No. 3",
+    "fr": "Concerto brandebourgeois n° 3",
+    "de": "Brandenburgisches Konzert Nr. 3",
+    "es": "Concierto de Brandeburgo n.º 3"
+   },
+   "performer": "",
+   "credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org. Note: this file was not recorded at the same concert as the other two movements of Bach's Brandenburg Concerto No. 3; the re",
+   "source": "https://commons.wikimedia.org/wiki/File:Bach_-_Brandenburg_Concerto_No._3_-_3._Allegro.ogg",
+   "license": "CC BY-SA 2.0",
+   "title": "Bach - Brandenburg Concerto No. 3 - 3. Allegro.ogg",
+   "file": "brand3.mp3",
+   "from": 32.8,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "cello1",
+   "composer": "Johann Sebastian Bach",
+   "face": "bach",
+   "work": {
+    "it": "Suite per violoncello n. 1, BWV 1007",
+    "en": "Cello Suite No. 1, BWV 1007",
+    "fr": "Suite pour violoncelle n° 1, BWV 1007",
+    "de": "Cellosuite Nr. 1 BWV 1007",
+    "es": "Suite para violonchelo n.º 1, BWV 1007"
+   },
+   "performer": "Fopseh",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg",
+   "license": "CC0",
+   "title": "Bach Cello Suite 1 Prelude (BWV 1007) Played by Chris.ogg",
+   "file": "cello1.mp3",
+   "from": 18.6,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "gold",
+   "composer": "Johann Sebastian Bach",
+   "face": "bach",
+   "work": {
+    "it": "Variazioni Goldberg, BWV 988",
+    "en": "Goldberg Variations, BWV 988",
+    "fr": "Variations Goldberg, BWV 988",
+    "de": "Goldberg-Variationen BWV 988",
+    "es": "Variaciones Goldberg, BWV 988"
+   },
+   "performer": "",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/4107-goldberg-variations-bwv-988/ The Musopen website requires all ",
+   "source": "https://commons.wikimedia.org/wiki/File:Bach,_J_S_-_Goldberg_Variations,_BWV988_-_12._Variation_11_(Shelley_Katz).flac",
+   "license": "Public domain",
+   "title": "Bach, J S - Goldberg Variations, BWV988 - 12. Variation 11 (Shelley Katz).flac",
+   "file": "gold.mp3",
+   "from": 0.0,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "spring",
+   "composer": "Antonio Vivaldi",
+   "face": "vivaldi",
+   "work": {
+    "it": "Le quattro stagioni: La primavera",
+    "en": "The Four Seasons: Spring",
+    "fr": "Les Quatre Saisons : Le Printemps",
+    "de": "Die vier Jahreszeiten: Frühling",
+    "es": "Las cuatro estaciones: La primavera"
+   },
+   "performer": "",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+   "license": "CC BY-SA 4.0",
+   "title": "Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga",
+   "file": "spring.mp3",
+   "from": 25.8,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "winter",
+   "composer": "Antonio Vivaldi",
+   "face": "vivaldi",
+   "work": {
+    "it": "Le quattro stagioni: L'inverno",
+    "en": "The Four Seasons: Winter",
+    "fr": "Les Quatre Saisons : L'Hiver",
+    "de": "Die vier Jahreszeiten: Winter",
+    "es": "Las cuatro estaciones: El invierno"
+   },
+   "performer": "",
+   "credit": "By uploader",
+   "source": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga",
+   "license": "CC BY-SA 4.0",
+   "title": "Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - John Harrison violin.oga",
+   "file": "winter.mp3",
+   "from": 25.1,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "water",
+   "composer": "Georg Friedrich Händel",
+   "face": "handel",
+   "work": {
+    "it": "Water Music",
+    "en": "Water Music",
+    "fr": "Water Music",
+    "de": "Wassermusik",
+    "es": "Música acuática"
+   },
+   "performer": "",
+   "credit": "http://pool.publicdomainproject.org/index.php?title=Hmv-c3306-2er623",
+   "source": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_The_Hall%C3%A9_-_Malcolm_Sargent_-_Water_Music,_HWV_348-350_-_Suite_in_F_major,_HWV_348_-_Air,_Bourr%C3%A9e_-_Handel_-_Harty_-_Hmv-c3306-2er623.flac",
+   "license": "Public domain",
+   "title": "PDP-CH - The Hallé - Malcolm Sargent - Water Music, HWV 348-350 - Suite in F major, HWV 348 - Air, Bourrée - Handel - Harty - Hmv-c3306-2er623.flac",
+   "file": "water.mp3",
+   "from": 31.7,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "messiah",
+   "composer": "Georg Friedrich Händel",
+   "face": "handel",
+   "work": {
+    "it": "Messiah",
+    "en": "Messiah",
+    "fr": "Le Messie",
+    "de": "Der Messias",
+    "es": "El Mesías"
+   },
+   "performer": "",
+   "credit": "The Internet Archive",
+   "source": "https://commons.wikimedia.org/wiki/File:Handel_Messiah_Hallelujah_by_Oratorio_Chorus.ogg",
+   "license": "Public domain",
+   "title": "Handel Messiah Hallelujah by Oratorio Chorus.ogg",
+   "file": "messiah.mp3",
+   "from": 26.5,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "noct92",
+   "composer": "Frédéric Chopin",
+   "face": "chopin",
+   "work": {
+    "it": "Notturno op. 9 n. 2",
+    "en": "Nocturne Op. 9 No. 2",
+    "fr": "Nocturne op. 9 n° 2",
+    "de": "Nocturne op. 9 Nr. 2",
+    "es": "Nocturno op. 9 n.º 2"
+   },
+   "performer": "",
+   "credit": "https://www.kickstarter.com/projects/Musopen/set-chopin-free/posts/1193714",
+   "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac",
+   "license": "Public domain",
+   "title": "Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
+   "file": "noct92.mp3",
+   "from": 32.6,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "funeral",
+   "composer": "Frédéric Chopin",
+   "face": "chopin",
+   "work": {
+    "it": "Sonata n. 2, op. 35 (Marcia funebre)",
+    "en": "Piano Sonata No. 2, Op. 35 (Funeral March)",
+    "fr": "Sonate n° 2, op. 35 (Marche funèbre)",
+    "de": "Klaviersonate Nr. 2 op. 35 (Trauermarsch)",
+    "es": "Sonata n.º 2, op. 35 (Marcha fúnebre)"
+   },
+   "performer": "Paul Pitman",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/2127/frederic-chopin/piano-sonata-no-2-in-b-flat-minor-funeral-marc",
+   "source": "https://commons.wikimedia.org/wiki/File:Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_IV_presto.ogg",
+   "license": "Public Domain",
+   "title": "Chopin Pitman sonata no 2 in b flat minor funeral march IV presto.ogg",
+   "file": "funeral.mp3",
+   "from": 15.0,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "brahms4",
+   "composer": "Johannes Brahms",
+   "face": "brahms",
+   "work": {
+    "it": "Sinfonia n. 4",
+    "en": "Symphony No. 4",
+    "fr": "Symphonie n° 4",
+    "de": "Sinfonie Nr. 4",
+    "es": "Sinfonía n.º 4"
+   },
+   "performer": "",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/67-symphony-no-4-in-e-minor-op-98/ The Musopen website requires all",
+   "source": "https://commons.wikimedia.org/wiki/File:Brahms_-_Symphony_No._4_in_E_minor,_Op._98_-_II._Andante_moderato_(Musopen_Symphony).flac",
+   "license": "Public domain",
+   "title": "Brahms - Symphony No. 4 in E minor, Op. 98 - II. Andante moderato (Musopen Symphony).flac",
+   "file": "brahms4.mp3",
+   "from": 80.9,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "tell",
+   "composer": "Gioachino Rossini",
+   "face": "rossini",
+   "work": {
+    "it": "Guglielmo Tell: Ouverture",
+    "en": "William Tell: Overture",
+    "fr": "Guillaume Tell : Ouverture",
+    "de": "Wilhelm Tell: Ouvertüre",
+    "es": "Guillermo Tell: Obertura"
+   },
+   "performer": "",
+   "credit": "https://web.archive.org/web/1/www.marineband.usmc.mil/downloads/audio/overture_to_william_tell.mp3.",
+   "source": "https://commons.wikimedia.org/wiki/File:Gioachino_Rossini,_William_Tell_Overture_(military_band_version,_2000).ogg",
+   "license": "Public domain",
+   "title": "Gioachino Rossini, William Tell Overture (military band version, 2000).ogg",
+   "file": "tell.mp3",
+   "from": 79.4,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "barbiere",
+   "composer": "Gioachino Rossini",
+   "face": "rossini",
+   "work": {
+    "it": "Il barbiere di Siviglia",
+    "en": "The Barber of Seville",
+    "fr": "Le Barbier de Séville",
+    "de": "Der Barbier von Sevilla",
+    "es": "El barbero de Sevilla"
+   },
+   "performer": "Gramophone and Typewriter Company",
+   "credit": "I found it on YouTube: https://www.youtube.com/watch?v=DyI9oqiKq3o",
+   "source": "https://commons.wikimedia.org/wiki/File:Rossini_-_Il_Barbiere_di_Siviglia_-_La_calunnia_-_Francesco_Navarini_(1903).ogg",
+   "license": "Public domain",
+   "title": "Rossini - Il Barbiere di Siviglia - La calunnia - Francesco Navarini (1903).ogg",
+   "file": "barbiere.mp3",
+   "from": 27.8,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "traviata",
+   "composer": "Giuseppe Verdi",
+   "face": "verdi",
+   "work": {
+    "it": "La traviata",
+    "en": "La traviata",
+    "fr": "La traviata",
+    "de": "La traviata",
+    "es": "La traviata"
+   },
+   "performer": "",
+   "credit": "Istituto centrale per i beni sonori ed audiovisivi",
+   "source": "https://commons.wikimedia.org/wiki/File:ICBSA_Verdi_-_La_traviata,_Sempre_libera.ogg",
+   "license": "CC BY-SA 4.0",
+   "title": "ICBSA Verdi - La traviata, Sempre libera.ogg",
+   "file": "traviata.mp3",
+   "from": 18.3,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "nabucco",
+   "composer": "Giuseppe Verdi",
+   "face": "verdi",
+   "work": {
+    "it": "Nabucco",
+    "en": "Nabucco",
+    "fr": "Nabucco",
+    "de": "Nabucco",
+    "es": "Nabucco"
+   },
+   "performer": "",
+   "credit": "Istituto centrale per i beni sonori ed audiovisivi",
+   "source": "https://commons.wikimedia.org/wiki/File:ICBSA_Verdi_-_Nabucco,_Va_pensiero.ogg",
+   "license": "CC BY-SA 4.0",
+   "title": "ICBSA Verdi - Nabucco, Va pensiero.ogg",
+   "file": "nabucco.mp3",
+   "from": 33.4,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "requiemv",
+   "composer": "Giuseppe Verdi",
+   "face": "verdi",
+   "work": {
+    "it": "Messa da Requiem",
+    "en": "Messa da Requiem",
+    "fr": "Messa da Requiem",
+    "de": "Messa da Requiem",
+    "es": "Messa da Requiem"
+   },
+   "performer": "",
+   "credit": "Istituto centrale per i beni sonori ed audiovisivi",
+   "source": "https://commons.wikimedia.org/wiki/File:ICBSA_Verdi_-_Messa_da_requiem_parte_01,_Requiem_aeternam.ogg",
+   "license": "CC BY-SA 4.0",
+   "title": "ICBSA Verdi - Messa da requiem parte 01, Requiem aeternam.ogg",
+   "file": "requiemv.mp3",
+   "from": 33.3,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "ride",
+   "composer": "Richard Wagner",
+   "face": "wagner",
+   "work": {
+    "it": "Die Walküre: Cavalcata delle valchirie",
+    "en": "Die Walküre: Ride of the Valkyries",
+    "fr": "La Walkyrie : Chevauchée des Walkyries",
+    "de": "Die Walküre: Walkürenritt",
+    "es": "La valquiria: Cabalgata de las valquirias"
+   },
+   "performer": "",
+   "credit": "Park Service Menlo Park site, Classical Music collection",
+   "source": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_Ride_of_the_Valkyries.ogg",
+   "license": "Public domain",
+   "title": "Richard Wagner - Ride of the Valkyries.ogg",
+   "file": "ride.mp3",
+   "from": 30.9,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "adagietto",
+   "composer": "Gustav Mahler",
+   "face": "mahler",
+   "work": {
+    "it": "Sinfonia n. 5",
+    "en": "Symphony No. 5",
+    "fr": "Symphonie n° 5",
+    "de": "Sinfonie Nr. 5",
+    "es": "Sinfonía n.º 5"
+   },
+   "performer": "Peabody Symphony Orchestra",
+   "credit": "https://archive.org/details/Mahler_Symphony_5/04.PSO020103-Mahler-5-IV.mp3",
+   "source": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_No._5,_I._Trauermarsch.ogg",
+   "license": "CC0",
+   "title": "Mahler Symphony No. 5, I. Trauermarsch.ogg",
+   "file": "adagietto.mp3",
+   "from": 91.7,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "newworld",
+   "composer": "Antonín Dvořák",
+   "face": "dvorak",
+   "work": {
+    "it": "Sinfonia n. 9 «Dal Nuovo Mondo»",
+    "en": "Symphony No. 9 \"From the New World\"",
+    "fr": "Symphonie n° 9 « du Nouveau Monde »",
+    "de": "Sinfonie Nr. 9 „Aus der Neuen Welt“",
+    "es": "Sinfonía n.º 9 «Del Nuevo Mundo»"
+   },
+   "performer": "",
+   "credit": "http://www.musopen.com",
+   "source": "https://commons.wikimedia.org/wiki/File:Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27,_op._95_-_i._adagio_-_allegro_molto.ogg",
+   "license": "Public domain",
+   "title": "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - i. adagio - allegro molto.ogg",
+   "file": "newworld.mp3",
+   "from": 72.5,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "swan",
+   "composer": "Camille Saint-Saëns",
+   "face": "saintsaens",
+   "work": {
+    "it": "Il carnevale degli animali: Il cigno",
+    "en": "The Carnival of the Animals: The Swan",
+    "fr": "Le Carnaval des animaux : Le Cygne",
+    "de": "Karneval der Tiere: Der Schwan",
+    "es": "El carnaval de los animales: El cisne"
+   },
+   "performer": "",
+   "credit": "http://www.garageband.com/artist/cello",
+   "source": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-SAINT_SAENS_CARNIVAL_OF_ANIMALS_THE_SWAN.ogg",
+   "license": "CC BY-SA 3.0",
+   "title": "JOHN MICHEL CELLO-SAINT SAENS CARNIVAL OF ANIMALS THE SWAN.ogg",
+   "file": "swan.mp3",
+   "from": 18.7,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "wedding",
+   "composer": "Felix Mendelssohn",
+   "face": "mendelssohn",
+   "work": {
+    "it": "Sogno di una notte di mezza estate: Marcia nuziale",
+    "en": "A Midsummer Night's Dream: Wedding March",
+    "fr": "Le Songe d'une nuit d'été : Marche nuptiale",
+    "de": "Ein Sommernachtstraum: Hochzeitsmarsch",
+    "es": "El sueño de una noche de verano: Marcha nupcial"
+   },
+   "performer": "European Archive",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/317-a-midsummer-nights-dream-op-61/ The Musopen website requires al",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Midsummer_Night%27s_Dream_Op._61_Wedding_March_(Mendelssohn)_European_Archive.ogg",
+   "license": "Public domain",
+   "title": "A Midsummer Night's Dream Op. 61 Wedding March (Mendelssohn) European Archive.ogg",
+   "file": "wedding.mp3",
+   "from": 35.2,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "traum",
+   "composer": "Robert Schumann",
+   "face": "schumann",
+   "work": {
+    "it": "Kinderszenen: Träumerei",
+    "en": "Kinderszenen: Träumerei",
+    "fr": "Scènes d'enfants : Rêverie",
+    "de": "Kinderszenen: Träumerei",
+    "es": "Escenas de niños: Ensueño"
+   },
+   "performer": "Edigarmonteiro",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4umerei_(Kinderszenen,_Op_15_No_7)_-_Robert_Schumann.wav",
+   "license": "CC BY-SA 3.0",
+   "title": "Träumerei (Kinderszenen, Op 15 No 7) - Robert Schumann.wav",
+   "file": "traum.mp3",
+   "from": 19.0,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "liebes",
+   "composer": "Franz Liszt",
+   "face": "liszt",
+   "work": {
+    "it": "Liebestraum n. 3",
+    "en": "Liebestraum No. 3",
+    "fr": "Rêve d'amour n° 3",
+    "de": "Liebestraum Nr. 3",
+    "es": "Sueño de amor n.º 3"
+   },
+   "performer": "",
+   "credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+   "source": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Liebestraum,_Ab_Major.ogg",
+   "license": "CC BY-SA 2.0",
+   "title": "Franz Liszt - Liebestraum, Ab Major.ogg",
+   "file": "liebes.mp3",
+   "from": 34.0,
+   "windows": [
+    [
+     0.3,
+     37.5
+    ],
+    [
+     44.2,
+     58.9
+    ],
+    [
+     61.2,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "rhaps2",
+   "composer": "Franz Liszt",
+   "face": "liszt",
+   "work": {
+    "it": "Rapsodia ungherese n. 2",
+    "en": "Hungarian Rhapsody No. 2",
+    "fr": "Rhapsodie hongroise n° 2",
+    "de": "Ungarische Rhapsodie Nr. 2",
+    "es": "Rapsodia húngara n.º 2"
+   },
+   "performer": "",
+   "credit": "http://pool.publicdomainproject.org/index.php?title=Hmv-db3086-2a03101",
+   "source": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_Philadelphia_Orchestra_-_Stokowski_-_Hungarian_Rhapsody_No._2_in_C-sharp_minor,_S_244-2_-_Liszt_-_Hmv-db3086-2a03101.flac",
+   "license": "Public domain",
+   "title": "PDP-CH - Philadelphia Orchestra - Stokowski - Hungarian Rhapsody No. 2 in C-sharp minor, S 244-2 - Liszt - Hmv-db3086-2a03101.flac",
+   "file": "rhaps2.mp3",
+   "from": 30.4,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "carmen",
+   "composer": "Georges Bizet",
+   "face": "bizet",
+   "work": {
+    "it": "Carmen",
+    "en": "Carmen",
+    "fr": "Carmen",
+    "de": "Carmen",
+    "es": "Carmen"
+   },
+   "performer": "Musopen",
+   "credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/1059/georges-bizet/carmen/ The Musopen website requires all uploade",
+   "source": "https://commons.wikimedia.org/wiki/File:Bizet_-_Carmen_-_Toreador_Song_(French,_Musopen).ogg",
+   "license": "CC0",
+   "title": "Bizet - Carmen - Toreador Song (French, Musopen).ogg",
+   "file": "carmen.mp3",
+   "from": 32.5,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "bumble",
+   "composer": "Nikolaj Rimskij-Korsakov",
+   "face": "rimsky",
+   "work": {
+    "it": "Il volo del calabrone",
+    "en": "Flight of the Bumblebee",
+    "fr": "Le Vol du bourdon",
+    "de": "Hummelflug",
+    "es": "El vuelo del moscardón"
+   },
+   "performer": "US Army Band",
+   "credit": "http://www.usarmyband.com/Audio/army_strings_audio_downloads.html (last accessed 18th May 2011)",
+   "source": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov_-_flight_of_the_bumblebee.oga",
+   "license": "Public domain",
+   "title": "Rimsky-Korsakov - flight of the bumblebee.oga",
+   "file": "bumble.mp3",
+   "from": 0.0,
+   "windows": [
+    [
+     0.3,
+     73.8
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "baldmt",
+   "composer": "Modest Musorgskij",
+   "face": "mussorgsky",
+   "work": {
+    "it": "Una notte sul Monte Calvo",
+    "en": "Night on Bald Mountain",
+    "fr": "Une nuit sur le mont Chauve",
+    "de": "Eine Nacht auf dem kahlen Berge",
+    "es": "Una noche en el monte pelado"
+   },
+   "performer": "",
+   "credit": "http://www.musopen.com Source might be http://musopen.org/music/piece/178",
+   "source": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+   "license": "Public domain",
+   "title": "Modest Mussorgsky - night on bald mountain.ogg",
+   "file": "baldmt.mp3",
+   "from": 88.0,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "prelc",
+   "composer": "Sergej Rachmaninov",
+   "face": "rachmaninov",
+   "work": {
+    "it": "Preludio in do diesis minore, op. 3 n. 2",
+    "en": "Prelude in C-sharp minor, Op. 3 No. 2",
+    "fr": "Prélude en ut dièse mineur, op. 3 n° 2",
+    "de": "Prélude cis-Moll op. 3 Nr. 2",
+    "es": "Preludio en do sostenido menor, op. 3 n.º 2"
+   },
+   "performer": "",
+   "credit": "U.S. National Park Service Menlo Park division",
+   "source": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_performs_Rachmaninoff%27s_Prelude_in_C_sharp_minor,_Op._3.ogg",
+   "license": "Public domain",
+   "title": "Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg",
+   "file": "prelc.mp3",
+   "from": 27.3,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "bolero",
+   "composer": "Maurice Ravel",
+   "face": "ravel",
+   "work": {
+    "it": "Boléro",
+    "en": "Boléro",
+    "fr": "Boléro",
+    "de": "Boléro",
+    "es": "Bolero"
+   },
+   "performer": "",
+   "credit": "[1]",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolero-Maurice_Ravel-1930.ogg",
+   "license": "Public domain",
+   "title": "Bolero-Maurice Ravel-1930.ogg",
+   "file": "bolero.mp3",
+   "from": 114.3,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "id": "moon",
+   "composer": "Ludwig van Beethoven",
+   "face": "beethoven",
+   "work": {
+    "it": "Sonata «Al chiaro di luna», op. 27 n. 2",
+    "en": "\"Moonlight\" Sonata, Op. 27 No. 2",
+    "fr": "Sonate « Clair de lune », op. 27 n° 2",
+    "de": "Mondscheinsonate op. 27 Nr. 2",
+    "es": "Sonata «Claro de luna», op. 27 n.º 2"
+   },
+   "performer": "",
+   "credit": "http://www.piano-midi.de/ogg.htm (created in MIDI and recorded from a digital piano)",
+   "source": "https://commons.wikimedia.org/wiki/File:Beethoven_Moonlight_2nd_movement.ogg",
+   "license": "CC BY-SA 2.0 de",
+   "title": "Beethoven Moonlight 2nd movement.ogg",
+   "file": "moon.mp3",
+   "from": 15.0,
+   "windows": [
+    [
+     0.3,
+     89.7
+    ]
+   ],
+   "verified": true
+  }
+ ]
+}
