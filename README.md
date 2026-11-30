@@ -1,4 +1,4 @@
-# Susiscore — sito pubblico
+# Suscore — sito pubblico
 
-Solo la pagina di presentazione e l'informativa sulla privacy di Susiscore (nessun codice dell'app).
+Solo la pagina di presentazione e l'informativa sulla privacy di Suscore (nessun codice dell'app).
 Contatto: susiscore@gmail.com
