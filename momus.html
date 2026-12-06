@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caffè Momus · Suscore</title>
+<link rel="icon" href="favicon-64.png">
+<style>
+  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #f6f1e7; color: #173f30; display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+  main { max-width: 520px; padding: 28px; text-align: center; }
+  img { width: 100%; max-width: 420px; border-radius: 14px; box-shadow: 0 8px 30px rgba(23,63,48,.2); }
+  h1 { font-size: 28px; margin: 18px 0 4px; }
+  .motto { font-style: italic; color: #2e7d5b; margin: 0 0 16px; font-size: 18px; }
+  p { font-size: 17px; line-height: 1.5; }
+  .err { color: #9b2c2c; }
+</style>
+</head>
+<body>
+<main>
+  <img src="momus-manifesto.webp" alt="Caffè Momus">
+  <h1>Caffè Momus</h1>
+  <p class="motto">Let's Händel It!</p>
+  <p id="msg">✓ Email confermata! Torna in <b>Suscore</b> e accedi al Caffè con la tua email e la tua password.<br><br>✓ Email confirmed! Go back to <b>Suscore</b> and sign in to the Café with your email and password.</p>
+</main>
+<script>
+  // Se Supabase segnala un errore (link scaduto), lo diciamo chiaramente; nessun dato viene salvato qui.
+  var q = new URLSearchParams((location.hash || '').slice(1) + '&' + location.search.slice(1));
+  if (q.get('error')) document.getElementById('msg').innerHTML = '<span class="err">Il link è scaduto o già usato. Torna in Suscore e chiedi una nuova email di conferma.<br><br>The link has expired or was already used. Go back to Suscore and request a new confirmation email.</span>';
+  if (location.hash) history.replaceState(null, '', location.pathname);
+</script>
+</body>
+</html>
