@@ -1,0 +1,21 @@
+# Musica vera e libera da diritti per i video di Suscore (registrazioni di musicisti veri, mai sintetizzatori).
+# Una riga per brano: «titolo esatto su Commons» oppure «cerca: parole» (prende le migliori registrazioni con licenza libera).
+File:The Modena Chamber Orchestra - Vivaldi's Spring, RV 269 - I. Allegro.ogg
+cerca: Vivaldi Spring Allegro Musopen
+cerca: Haydn string quartet Lark Adagio cantabile
+cerca: Haydn string quartet Op. 64 No. 5
+cerca: Mozart Eine kleine Nachtmusik Allegro
+cerca: Bach cello suite 1 prelude
+cerca: Bach Air on the G string
+cerca: Satie Gymnopedie 1
+cerca: Debussy Clair de lune
+cerca: Chopin Nocturne Op 9 No 2
+cerca: Vivaldi Winter Largo
+cerca: Grieg Morning Mood
+cerca: Tchaikovsky Waltz of the Flowers
+cerca: Tchaikovsky Nutcracker
+cerca: Rossini overture Barber of Seville
+cerca: Verdi La traviata prelude
+cerca: Brahms Hungarian Dance 5
+cerca: Mendelssohn Italian symphony
+cerca: Musopen string quartet

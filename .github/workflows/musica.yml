@@ -1,0 +1,21 @@
+name: Biblioteca musicale
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['musica/elenco.txt', 'musica/scarica.py', '.github/workflows/musica.yml']
+permissions:
+  contents: write
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 musica/scarica.py
+      - name: Pubblica nella release «musica»
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view musica >/dev/null 2>&1 || gh release create musica --title "Biblioteca musicale Suscore" --notes "Registrazioni vere, libere da diritti, per i video di Suscore. Elenco e licenze in catalogo.json."
+          gh release upload musica musica/out/* --clobber
