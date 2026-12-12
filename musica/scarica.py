@@ -1,5 +1,5 @@
 """Scarica da Wikimedia Commons registrazioni VERE con licenza libera (pubblico dominio / CC0 / PDM).
-Scarta MIDI, sintetizzatori e brani troppo corti. Scrive musica/out/*.mp3 e musica/out/catalogo.json."""
+Scarta MIDI, sintetizzatori e brani troppo corti. Scrive musica/out/*.flac (qualità originale, solo stereo ≥ 44,1 kHz) e musica/out/catalogo.json."""
 import json, os, re, subprocess, time, urllib.parse, urllib.request
 API = 'https://commons.wikimedia.org/w/api.php'
 UA = 'SuscoreMusicBot/1.0 (https://github.com/spottimichele93-sudo/susiscore-sito; susiscore@gmail.com)'
@@ -59,10 +59,17 @@ for riga in open('musica/elenco.txt', encoding='utf-8'):
             open(src, 'wb').write(urllib.request.urlopen(req, timeout=180).read())
         except Exception as e:
             print('errore scaricamento', t, e); continue
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:a', 'libmp3lame', '-b:a', '224k', f'musica/out/{nome}.mp3'], check=False)
+        # qualità: solo stereo e almeno 44,1 kHz; si conserva la qualità originale in FLAC (niente MP3 intermedi)
+        pr = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=channels,sample_rate',
+                             '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(',')
+        try: sr, ch = int(pr[0]), int(pr[1])
+        except Exception: sr, ch = 0, 0
+        if ch < 2 or sr < 44100:
+            print('qualità bassa (mono o < 44,1 kHz)', t, sr, ch); os.remove(src); continue
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:a:0', '-c:a', 'flac', f'musica/out/{nome}.flac'], check=False)
         os.remove(src)
         visti.add(t); presi += 1
-        cat.append(dict(file=f'{nome}.mp3', titolo=t, pagina='https://commons.wikimedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')),
+        cat.append(dict(file=f'{nome}.flac', hz=sr, canali=ch, titolo=t, pagina='https://commons.wikimedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')),
                         licenza=lic, artista=artista, descrizione=desc, durata=round(dur, 1), cercato=riga))
         print('OK', t, lic, dur)
         time.sleep(1.5)
