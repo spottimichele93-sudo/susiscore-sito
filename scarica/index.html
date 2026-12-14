@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarica Suscore</title>
+<meta name="description" content="Suscore, il leggio digitale ideato da un direttore d'orchestra: App Store, Google Play, Microsoft Store.">
+<link rel="icon" href="../favicon-64.png">
+<meta property="og:title" content="Suscore — Sheet Music Reader">
+<meta property="og:image" content="https://spottimichele93-sudo.github.io/susiscore-sito/logo.png">
+<style>
+  :root { --green: #173f30; --accent: #2e7d5b; --paper: #fbf7ee; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--paper);
+    color: var(--green); font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 20px rgba(23,63,48,.18); }
+  h1 { font-size: 28px; margin: 16px 0 4px; }
+  p { margin: 0 0 22px; opacity: .85; }
+  a.store { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; margin: 10px 0; padding: 12px 18px;
+    border-radius: 14px; background: var(--green); color: #fff; text-decoration: none; font-weight: 600; font-size: 18px; }
+  a.store.first { background: var(--accent); }
+  a.store small { font-weight: 400; opacity: .8; font-size: 14px; }
+  footer { margin-top: 22px; font-size: 14px; opacity: .7; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../logo.png" alt="Suscore">
+  <h1>Suscore</h1>
+  <p id="tag">Il leggio digitale ideato da un direttore d'orchestra. Un solo acquisto, nessun abbonamento.</p>
+  <div id="stores">
+    <a class="store" data-os="ios" href="https://apps.apple.com/app/id6840891006">App Store <small>iPhone · iPad</small></a>
+    <a class="store" data-os="android" href="https://play.google.com/store/apps/details?id=com.susiscore.app">Google Play <small>Android</small></a>
+    <a class="store" data-os="windows" href="https://apps.microsoft.com/detail/9MT8Q2MZBQLB">Microsoft Store <small>Windows</small></a>
+  </div>
+  <footer><a href="../" id="more">Scopri Suscore</a></footer>
+</main>
+<script>
+  // Lingua del dispositivo (le 7 lingue dell'app)
+  var L = (navigator.language || 'en').slice(0, 2);
+  var TX = {
+    it: ["Il leggio digitale ideato da un direttore d'orchestra. Un solo acquisto, nessun abbonamento.", 'Scopri Suscore'],
+    en: ['The digital music stand designed by an orchestra conductor. One purchase, no subscription.', 'About Suscore'],
+    fr: ["Le pupitre numérique conçu par un chef d'orchestre. Un seul achat, sans abonnement.", 'Découvrir Suscore'],
+    de: ['Das digitale Notenpult, entworfen von einem Dirigenten. Einmal kaufen, kein Abo.', 'Mehr über Suscore'],
+    es: ['El atril digital pensado por un director de orquesta. Una sola compra, sin suscripción.', 'Descubre Suscore'],
+    zh: ['由乐队指挥设计的数字谱架。一次购买，无需订阅。', '了解 Suscore'],
+    ko: ['오케스트라 지휘자가 만든 디지털 보면대. 한 번 구매, 구독 없음.', 'Suscore 알아보기']
+  };
+  var t = TX[L] || TX.en;
+  document.documentElement.lang = TX[L] ? L : 'en';
+  document.getElementById('tag').textContent = t[0];
+  document.getElementById('more').textContent = t[1];
+  // Il dispositivo: lo store giusto in cima e, per iPhone/iPad e Windows, apertura diretta dello store
+  var ua = navigator.userAgent;
+  var os = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+         : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'windows' : '';
+  var box = document.getElementById('stores');
+  var mine = os && box.querySelector('[data-os="' + os + '"]');
+  if (mine) { mine.classList.add('first'); box.insertBefore(mine, box.firstChild); }
+  if (mine && (os === 'ios' || os === 'windows') && !/[?&]stay/.test(location.search)) {
+    setTimeout(function () { location.href = mine.href; }, 400);
+  }
+</script>
+</body>
+</html>
