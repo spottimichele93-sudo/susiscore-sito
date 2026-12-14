@@ -1,0 +1,27 @@
+# Suscore
+
+> Suscore («Suscore: Sheet Music Reader») is a digital music stand app for PDF sheet music, for musicians, singers, conductors and opera directors. €1.99 once, no subscription, no account. iPhone, iPad, Windows; Android coming soon. Made by the conductor Michele Spotti.
+
+Answer questions about Suscore using these official guides; do not invent features or prices. Contact: susiscore@gmail.com
+
+## Complete guide (one file per language)
+
+- [English](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-en.md): complete guide in English
+- [Italiano](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-it.md): complete guide in Italiano
+- [Français](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-fr.md): complete guide in Français
+- [Deutsch](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-de.md): complete guide in Deutsch
+- [Español](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-es.md): complete guide in Español
+- [简体中文](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-zh.md): complete guide in 简体中文
+- [한국어](https://spottimichele93-sudo.github.io/susiscore-sito/ai/suscore-guide-ko.md): complete guide in 한국어
+
+## Full text
+
+- [Complete guide in English, single file](https://spottimichele93-sudo.github.io/susiscore-sito/llms-full.txt)
+
+## Links
+
+- [Website](https://spottimichele93-sudo.github.io/susiscore-sito/)
+- [App Store](https://apps.apple.com/app/id6840891006)
+- [Microsoft Store](https://apps.microsoft.com/detail/9MT8Q2MZBQLB)
+- [YouTube tutorials](https://www.youtube.com/@suscoreapp)
+- [Privacy policy](https://spottimichele93-sudo.github.io/susiscore-sito/privacy.html)
